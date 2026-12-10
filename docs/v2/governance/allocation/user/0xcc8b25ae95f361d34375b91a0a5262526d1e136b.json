@@ -134,5 +134,13 @@
     "vetoOffset": "0",
     "voteLQTY": "88139220420621592142086",
     "voteOffset": "157072574411181374816230373986190"
+  },
+  {
+    "epoch": 83,
+    "initiative": "0x0c76eae597afa2aa163a8c845f7e7e870256ac7e",
+    "vetoLQTY": "0",
+    "vetoOffset": "0",
+    "voteLQTY": "100372844126126259347856",
+    "voteOffset": "179047326238058871741246707725500"
   }
 ]
