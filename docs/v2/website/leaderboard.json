@@ -1,0 +1,65 @@
+{
+  "total_row_count": 2635,
+  "rows": [
+    {
+      "rank": 1,
+      "address": "0x88108d1c7c1954ef6c4f4edd53fae4839c3402fb",
+      "points": 65654412902170960,
+      "percent": 0.1357256913227697
+    },
+    {
+      "rank": 2,
+      "address": "0x9d1dde01282f5fdd7bfe36a95d61cb97b900b0ac",
+      "points": 55007288780385730,
+      "percent": 0.11371516349759661
+    },
+    {
+      "rank": 3,
+      "address": "0xeee968c14acd0ee0499fc225a911f0ef4d48d661",
+      "points": 32976614983887270,
+      "percent": 0.0681717141061345
+    },
+    {
+      "rank": 4,
+      "address": "0x9a5922ccb154c9ccbde0f19ac62d48697e4103dd",
+      "points": 32333124549158856,
+      "percent": 0.06684144276179634
+    },
+    {
+      "rank": 5,
+      "address": "0xdad6b2ed2608429893c9d54e9734b4f36aed8637",
+      "points": 24339844684765532,
+      "percent": 0.05031713940464476
+    },
+    {
+      "rank": 6,
+      "address": "0x1111110f0f73c0b2ef09ec012eae758b3e03a902",
+      "points": 23525366867864588,
+      "percent": 0.04863339021126365
+    },
+    {
+      "rank": 7,
+      "address": "0xc17bdf57ef6cbffee59cb3b94c0018cf6149a536",
+      "points": 22609178879279500,
+      "percent": 0.04673937817710506
+    },
+    {
+      "rank": 8,
+      "address": "0xdc5f0ef73ee684851c09ae5bc203055572daa747",
+      "points": 21851886510131456,
+      "percent": 0.04517384699964665
+    },
+    {
+      "rank": 9,
+      "address": "0x5f3564918a39624d28d62b29e605446ac3310a4e",
+      "points": 21400399225025864,
+      "percent": 0.04424049886376878
+    },
+    {
+      "rank": 10,
+      "address": "0x9bb4ffa5c5c1f01f23165e02655a29614ecd7ac4",
+      "points": 17923915104884088,
+      "percent": 0.03705365201339856
+    }
+  ]
+}
