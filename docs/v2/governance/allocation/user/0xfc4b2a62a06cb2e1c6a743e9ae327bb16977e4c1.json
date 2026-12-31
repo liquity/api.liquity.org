@@ -238,5 +238,37 @@
     "vetoOffset": "0",
     "voteLQTY": "4632089475632664655754",
     "voteOffset": "8189267618591731530309557946934"
+  },
+  {
+    "epoch": 86,
+    "initiative": "0x0c76eae597afa2aa163a8c845f7e7e870256ac7e",
+    "vetoLQTY": "0",
+    "vetoOffset": "0",
+    "voteLQTY": "1267699544589434604295",
+    "voteOffset": "2244535755118709075975176663319"
+  },
+  {
+    "epoch": 86,
+    "initiative": "0x69efec83296c711db4a403b1ee281e87f99590d6",
+    "vetoLQTY": "0",
+    "vetoOffset": "0",
+    "voteLQTY": "507079817835773841718",
+    "voteOffset": "897814302047483630390070665327"
+  },
+  {
+    "epoch": 86,
+    "initiative": "0xb42448852a1bfc99d66ed53c65e2b49cf954f615",
+    "vetoLQTY": "0",
+    "vetoOffset": "0",
+    "voteLQTY": "2028319271343095366872",
+    "voteOffset": "3591257208189934521560282661311"
+  },
+  {
+    "epoch": 86,
+    "initiative": "0xba415afa8fcd65196764b5e08cb4dbf90bee33b4",
+    "vetoLQTY": "0",
+    "vetoOffset": "0",
+    "voteLQTY": "1267699544589434604295",
+    "voteOffset": "2244535755118709075975176663319"
   }
 ]
